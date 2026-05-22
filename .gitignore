@@ -1,7 +1,6 @@
 node_modules
 dist
 .npm-cache
-.env
 firebase/*.json
 .vercel
 temp_mobile_repo
@@ -10,3 +9,5 @@ tsconfig.tsbuildinfo
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+branch_structure.json
+config.bat
